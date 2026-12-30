@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hotwave"
+version = "0.1.0"
+description = "中文热榜聚合 CLI：微博/知乎/B站/抖音/头条/百度热搜一条命令全看完"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["trending", "hot-search", "weibo", "zhihu", "cli", "热搜", "热榜"]
+
+[project.scripts]
+hotwave = "hotwave.cli:main"
+
+[tool.setuptools]
+packages = ["hotwave"]
