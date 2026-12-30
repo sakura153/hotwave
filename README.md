@@ -9,7 +9,7 @@
 ## 安装
 
 ```bash
-pip install hotwave
+pip install git+https://github.com/sakura153/hotwave.git
 # 或从源码
 git clone https://github.com/sakura153/hotwave.git
 cd hotwave && pip install .
